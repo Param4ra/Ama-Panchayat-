@@ -4,6 +4,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#16734a"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes">
 <title>Ama Panchayat</title>
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
 <style>
 :root{--green:#16734a;--green2:#279765;--light:#f3f7f4;--ink:#183329;--muted:#66756d;--line:#dbe5de;color-scheme:light}
 *{box-sizing:border-box}
@@ -116,7 +117,7 @@ welcome:`ଆମ ପଞ୍ଚାୟତକୁ ସ୍ୱାଗତ`,tagline:`ଆପ�
 yourName:`ଆପଣଙ୍କ ନାମ`,mobile:`ମୋବାଇଲ ନମ୍ବର`,yourVillage:`ଆପଣଙ୍କ ଗାଁ`,chooseV:`ଗାଁ ବାଛନ୍ତୁ`,start:`ଆରମ୍ଭ କରନ୍ତୁ`,errMobile:`୧୦ ଅଙ୍କର ମୋବାଇଲ ନମ୍ବର ଦିଅନ୍ତୁ।`,errName:`ଆପଣଙ୍କ ନାମ ଲେଖନ୍ତୁ।`,errVillage:`ଆପଣଙ୍କ ଗାଁ ବାଛନ୍ତୁ।`,
 deviceNote:`ଆପଣଙ୍କ ଅଭିଯୋଗ ଏହି ଫୋନ ସହ ଯୋଡ଼ା ରହିବ। ଫୋନ ବଦଳାଇଲେ କିମ୍ବା ବ୍ରାଉଜର ଡାଟା ସଫା କଲେ ପୁରୁଣା ଅଭିଯୋଗ ଦେଖାଯିବ ନାହିଁ।`,
 toAdmin:`ଅଧିକାରୀ ପ୍ରବେଶ`,toCit:`← ନାଗରିକ ଭାବେ ପ୍ରବେଶ`,toLang:`🌐 ଭାଷା ବଦଳାନ୍ତୁ`,email:`ଇମେଲ୍`,password:`ପାସୱାର୍ଡ`,enter:`ପ୍ରବେଶ କରନ୍ତୁ`,errLogin:`ଇମେଲ୍ କିମ୍ବା ପାସୱାର୍ଡ ଠିକ୍ ନୁହେଁ।`,notAdmin:`ଏହି ଖାତା ଅଧିକାରୀ ନୁହେଁ।`,
-netErr:`ଇଣ୍ଟରନେଟ୍ ସମସ୍ୟା। ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।`,refresh:`↻ ନବୀକରଣ`,
+netErr:`ଇଣ୍ଟରନେଟ୍ ସମସ୍ୟା। ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।`,install:`📲 ଫୋନରେ ଆପ୍ ଇନଷ୍ଟଲ୍ କରନ୍ତୁ`,installS:`ହୋମ ସ୍କ୍ରିନରେ ଆଇକନ୍ ଯୋଡ଼ନ୍ତୁ`,refresh:`↻ ନବୀକରଣ`,
 nHome:`ମୁଖ୍ୟ ପୃଷ୍ଠା`,nReport:`ଅଭିଯୋଗ`,nTrack:`ସ୍ଥିତି`,nNotices:`ସୂଚନା`,nProfile:`ପ୍ରୋଫାଇଲ`,nDash:`ସାରାଂଶ`,nList:`ଅଭିଯୋଗ`,nPost:`ସୂଚନା`,
 hello:`ନମସ୍କାର, {n}`,heroP:`ଆପଣଙ୍କ ଗାଁର ସମସ୍ୟା ଆମକୁ ଜଣାନ୍ତୁ। ଆମେ ସେଗୁଡ଼ିକୁ ସମ୍ପୃକ୍ତ ଅଧିକାରୀଙ୍କ ନିକଟରେ ପହଞ୍ଚାଇବାରେ ସହଯୋଗ କରିବୁ।`,heroS:`୯ଟି ଗାଁ • ଗୋଟିଏ ଗ୍ରାମ ପଞ୍ଚାୟତ`,fileBtn:`＋ ଅଭିଯୋଗ ଦାଖଲ କରନ୍ତୁ`,myCount:`ମୋର ଅଭିଯୋଗ`,solvedCount:`ମୋର ସମାଧାନ ହୋଇଥିବା`,newNotice:`ନୂଆ ସୂଚନା`,allNotices:`ସବୁ ସୂଚନା ଦେଖନ୍ତୁ`,moreHdr:`ଅନ୍ୟାନ୍ୟ ସୁବିଧା`,
 noticesT:`ସାର୍ବଜନୀନ ସୂଚନା`,noticesS:`ବୈଠକ ଓ ଜରୁରୀ ଘୋଷଣା`,allowT:`ଭତ୍ତା ସମସ୍ୟା`,allowS:`ବାର୍ଦ୍ଧକ୍ୟ, ବିଧବା ଓ ଦିବ୍ୟାଙ୍ଗ ଭତ୍ତା`,ourVillages:`ଆମ ଗାଁଗୁଡ଼ିକ`,
@@ -138,7 +139,7 @@ welcome:`Welcome to Ama Panchayat`,tagline:`Your village, your voice`,chooseLang
 yourName:`Your name`,mobile:`Mobile number`,yourVillage:`Your village`,chooseV:`Select village`,start:`Get started`,errMobile:`Enter a 10-digit mobile number.`,errName:`Please enter your name.`,errVillage:`Please select your village.`,
 deviceNote:`Your complaints stay linked to this phone. If you change phones or clear browser data, old complaints will not show.`,
 toAdmin:`Officer login`,toCit:`← Log in as villager`,toLang:`🌐 Change language`,email:`Email`,password:`Password`,enter:`Log in`,errLogin:`Wrong email or password.`,notAdmin:`This account is not an officer account.`,
-netErr:`Network problem. Please try again.`,refresh:`↻ Refresh`,
+netErr:`Network problem. Please try again.`,install:`📲 Install app on your phone`,installS:`Add an icon to your home screen`,refresh:`↻ Refresh`,
 nHome:`Home`,nReport:`Report`,nTrack:`Status`,nNotices:`Notices`,nProfile:`Profile`,nDash:`Summary`,nList:`Complaints`,nPost:`Notices`,
 hello:`Hello, {n}`,heroP:`Tell us about the problems in your village. We will help take them to the right officials.`,heroS:`9 villages • One Gram Panchayat`,fileBtn:`＋ File a complaint`,myCount:`My complaints`,solvedCount:`My resolved`,newNotice:`Latest notice`,allNotices:`See all notices`,moreHdr:`More services`,
 noticesT:`Public notices`,noticesS:`Meetings and urgent announcements`,allowT:`Allowance problems`,allowS:`Old-age, widow and disability allowance`,ourVillages:`Our villages`,
@@ -218,7 +219,7 @@ function draw(keep){
  const y=window.scrollY;const p=P[out?'login':S.page](S.arg);
  $('main').onclick=null;$('main').innerHTML=p.html;p.bind&&p.bind();
  if(!out){let cur=PARENT[S.page]||S.page;$('nav').innerHTML=NAV[S.role].map(([k,i,l])=>`<button data-k="${k}" class="${k===cur?'active':''}"><i>${i}</i>${t(l)}</button>`).join('')}
- window.scrollTo(0,keep?y:0);
+ window.scrollTo(0,keep?y:0);syncInstall();
 }
 $('nav').addEventListener('click',e=>{const b=e.target.closest('button');b&&go(b.dataset.k)});
 $('logout').onclick=()=>{sess=null;store.del('ap_sess');S.role=null;S.user=null;data=[];notices=[];draw()};
@@ -238,7 +239,7 @@ async function adminLogin(email,pw){
  if(ok!==true){sess=null;store.del('ap_sess');throw new Error(t('notAdmin'))}
  S.role='admin';S.user={name:email,uid:sess.uid};
 }
-P.login=()=>({html:`<div class="login card"><div class="ico">🏡</div><h2 style="margin:6px 0 4px">${t('welcome')}</h2><p class="muted" style="margin:0 0 6px">${t('tagline')}</p><div id="lstep"></div><button class="link" id="toAdmin"></button><br><button class="link" id="toLang"></button></div>`,
+P.login=()=>({html:`<div class="login card"><div class="ico">🏡</div><h2 style="margin:6px 0 4px">${t('welcome')}</h2><p class="muted" style="margin:0 0 6px">${t('tagline')}</p><div id="lstep"></div><button class="link inst" hidden onclick="doInstall()">${t('install')}</button><br><button class="link" id="toAdmin"></button><br><button class="link" id="toLang"></button></div>`,
  bind(){let mode='citizen';
   const step=n=>{const b=$('lstep');
    if(n===0)b.innerHTML=`<div class="muted" style="margin-top:8px">${L.or.chooseLang} / ${L.en.chooseLang}</div><div class="langs"><button class="btn" data-l="or">ଓଡ଼ିଆ</button><button class="btn" data-l="en">English</button></div>`;
@@ -273,6 +274,7 @@ const missing=()=>({html:`${back(S.from)}<div class="empty">${t('notFound')}</di
 P.home=()=>{const solved=data.filter(x=>x.st==='done').length,n=notices[0];
  return{html:`<section class="hero"><h1>${t('hello',{n:esc(S.user.name)})}</h1><p>${t('heroP')}</p><small>${t('heroS')}</small></section>
  <button class="btn wide" onclick="go('report')">${t('fileBtn')}</button>
+ <button class="tile inst" hidden onclick="doInstall()" style="margin-top:10px"><span class="ico">📲</span><div><b>${t('install').replace('📲 ','')}</b><small>${t('installS')}</small></div></button>
  <div class="grid2" style="margin:14px 0 6px"><div class="stat" style="--c:#16734a"><b>${nm(data.length)}</b><span>${t('myCount')}</span></div><div class="stat" style="--c:#16734a"><b>${nm(solved)}</b><span>${t('solvedCount')}</span></div></div>
  ${n?`<h2>${t('newNotice')}</h2><button class="tile" onclick="go('notices')"><span class="ico">📢</span><div><b>${esc(n.title)}</b><small>${fmt(n.t)} • ${t('allNotices')}</small></div></button>`:''}
  <h2>${t('moreHdr')}</h2><div class="tiles">
@@ -359,6 +361,14 @@ P.post=()=>({html:`${refreshBtn}<h2 style="margin-top:6px">${t('postT')}</h2><fo
  <h2>${t('postedH')}</h2>${notices.map(n=>`<div class="card"><div style="display:flex;justify-content:space-between;gap:10px"><b>${esc(n.title)}</b>${ntPill(n.type)}</div><div class="muted" style="margin-top:4px">${fmt(n.t)}</div></div>`).join('')}`,
  bind(){$('pf').onsubmit=async e=>{e.preventDefault();const ti=$('pt').value.trim(),b=$('pb').value.trim();if(!ti||b.length<10)return $('e').textContent=t('errPost');
   try{await rest('notices',{method:'POST',body:{type:$('pk').value,title:ti,body:b}});await load();toast(t('published'));draw()}catch(err){fail(err)}}}});
+
+/* ---------- install as app (PWA) ---------- */
+let deferredPrompt=null;
+function syncInstall(){document.querySelectorAll('.inst').forEach(e=>e.hidden=!deferredPrompt)}
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredPrompt=e;syncInstall()});
+window.addEventListener('appinstalled',()=>{deferredPrompt=null;syncInstall()});
+async function doInstall(){if(!deferredPrompt)return;deferredPrompt.prompt();try{await deferredPrompt.userChoice}catch(e){}deferredPrompt=null;syncInstall()}
+if('serviceWorker' in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
 
 /* ---------- start ---------- */
 (async function init(){
