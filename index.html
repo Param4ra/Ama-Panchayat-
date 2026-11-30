@@ -107,7 +107,7 @@ nav button.active{color:var(--green);background:#e8f3ec;font-weight:700}
 
 <script>
 const $=id=>document.getElementById(id);
-const CFG={url:'https://cnmzfvehzgjepsuqbvla.supabase.co',key:'sb_publishable_6XVFJ9joKcpRakvDCZQBiQ_tX9S8B8T'};
+const CFG={url:'https://cnmzfvehzgjepsuqbvla.supabase.co',key:'sb_publishable_6XVFJ9joKcpRakvDCZQBiQ_tX9S8B8T',turnstile:'0x4AAAAAAGZELrJWnS0ZKVaW'};
 const mem={};
 const store={get(k){try{return localStorage.getItem(k)}catch(e){return mem[k]??null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){mem[k]=v}},del(k){try{localStorage.removeItem(k)}catch(e){delete mem[k]}}};
 let lang='or';
@@ -117,7 +117,7 @@ welcome:`ଆମ ପଞ୍ଚାୟତକୁ ସ୍ୱାଗତ`,tagline:`ଆପ�
 yourName:`ଆପଣଙ୍କ ନାମ`,mobile:`ମୋବାଇଲ ନମ୍ବର`,yourVillage:`ଆପଣଙ୍କ ଗାଁ`,chooseV:`ଗାଁ ବାଛନ୍ତୁ`,start:`ଆରମ୍ଭ କରନ୍ତୁ`,errMobile:`୧୦ ଅଙ୍କର ମୋବାଇଲ ନମ୍ବର ଦିଅନ୍ତୁ।`,errName:`ଆପଣଙ୍କ ନାମ ଲେଖନ୍ତୁ।`,errVillage:`ଆପଣଙ୍କ ଗାଁ ବାଛନ୍ତୁ।`,
 deviceNote:`ଆପଣଙ୍କ ଅଭିଯୋଗ ଏହି ଫୋନ ସହ ଯୋଡ଼ା ରହିବ। ଫୋନ ବଦଳାଇଲେ କିମ୍ବା ବ୍ରାଉଜର ଡାଟା ସଫା କଲେ ପୁରୁଣା ଅଭିଯୋଗ ଦେଖାଯିବ ନାହିଁ।`,
 toAdmin:`ଅଧିକାରୀ ପ୍ରବେଶ`,toCit:`← ନାଗରିକ ଭାବେ ପ୍ରବେଶ`,toLang:`🌐 ଭାଷା ବଦଳାନ୍ତୁ`,email:`ଇମେଲ୍`,password:`ପାସୱାର୍ଡ`,enter:`ପ୍ରବେଶ କରନ୍ତୁ`,errLogin:`ଇମେଲ୍ କିମ୍ବା ପାସୱାର୍ଡ ଠିକ୍ ନୁହେଁ।`,notAdmin:`ଏହି ଖାତା ଅଧିକାରୀ ନୁହେଁ।`,
-netErr:`ଇଣ୍ଟରନେଟ୍ ସମସ୍ୟା। ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।`,install:`📲 ଫୋନରେ ଆପ୍ ଇନଷ୍ଟଲ୍ କରନ୍ତୁ`,installS:`ହୋମ ସ୍କ୍ରିନରେ ଆଇକନ୍ ଯୋଡ଼ନ୍ତୁ`,refresh:`↻ ନବୀକରଣ`,
+netErr:`ଇଣ୍ଟରନେଟ୍ ସମସ୍ୟା। ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।`,install:`📲 ଫୋନରେ ଆପ୍ ଇନଷ୍ଟଲ୍ କରନ୍ତୁ`,installS:`ହୋମ ସ୍କ୍ରିନରେ ଆଇକନ୍ ଯୋଡ଼ନ୍ତୁ`,captchaWait:`ଯାଞ୍ଚ ସମ୍ପୂର୍ଣ୍ଣ ହେବା ପର୍ଯ୍ୟନ୍ତ ଅପେକ୍ଷା କରନ୍ତୁ।`,errAgree:`ଆଗକୁ ବଢ଼ିବା ପାଇଁ ଗୋପନୀୟତା ନୀତିରେ ସହମତ ହୁଅନ୍ତୁ।`,agree1:`ମୁଁ`,agree2:`ପଢ଼ିଛି ଓ ସହମତ ଅଟେ।`,policyT:`ଗୋପନୀୟତା ନୀତି`,limitErr:`ଆଜି ପାଇଁ ଅଭିଯୋଗ ସୀମା (୧୦) ପୂରଣ ହୋଇଯାଇଛି। ଆସନ୍ତାକାଲି ଚେଷ୍ଟା କରନ୍ତୁ।`,refresh:`↻ ନବୀକରଣ`,
 nHome:`ମୁଖ୍ୟ ପୃଷ୍ଠା`,nReport:`ଅଭିଯୋଗ`,nTrack:`ସ୍ଥିତି`,nNotices:`ସୂଚନା`,nProfile:`ପ୍ରୋଫାଇଲ`,nDash:`ସାରାଂଶ`,nList:`ଅଭିଯୋଗ`,nPost:`ସୂଚନା`,
 hello:`ନମସ୍କାର, {n}`,heroP:`ଆପଣଙ୍କ ଗାଁର ସମସ୍ୟା ଆମକୁ ଜଣାନ୍ତୁ। ଆମେ ସେଗୁଡ଼ିକୁ ସମ୍ପୃକ୍ତ ଅଧିକାରୀଙ୍କ ନିକଟରେ ପହଞ୍ଚାଇବାରେ ସହଯୋଗ କରିବୁ।`,heroS:`୯ଟି ଗାଁ • ଗୋଟିଏ ଗ୍ରାମ ପଞ୍ଚାୟତ`,fileBtn:`＋ ଅଭିଯୋଗ ଦାଖଲ କରନ୍ତୁ`,myCount:`ମୋର ଅଭିଯୋଗ`,solvedCount:`ମୋର ସମାଧାନ ହୋଇଥିବା`,newNotice:`ନୂଆ ସୂଚନା`,allNotices:`ସବୁ ସୂଚନା ଦେଖନ୍ତୁ`,moreHdr:`ଅନ୍ୟାନ୍ୟ ସୁବିଧା`,
 noticesT:`ସାର୍ବଜନୀନ ସୂଚନା`,noticesS:`ବୈଠକ ଓ ଜରୁରୀ ଘୋଷଣା`,allowT:`ଭତ୍ତା ସମସ୍ୟା`,allowS:`ବାର୍ଦ୍ଧକ୍ୟ, ବିଧବା ଓ ଦିବ୍ୟାଙ୍ଗ ଭତ୍ତା`,ourVillages:`ଆମ ଗାଁଗୁଡ଼ିକ`,
@@ -139,7 +139,7 @@ welcome:`Welcome to Ama Panchayat`,tagline:`Your village, your voice`,chooseLang
 yourName:`Your name`,mobile:`Mobile number`,yourVillage:`Your village`,chooseV:`Select village`,start:`Get started`,errMobile:`Enter a 10-digit mobile number.`,errName:`Please enter your name.`,errVillage:`Please select your village.`,
 deviceNote:`Your complaints stay linked to this phone. If you change phones or clear browser data, old complaints will not show.`,
 toAdmin:`Officer login`,toCit:`← Log in as villager`,toLang:`🌐 Change language`,email:`Email`,password:`Password`,enter:`Log in`,errLogin:`Wrong email or password.`,notAdmin:`This account is not an officer account.`,
-netErr:`Network problem. Please try again.`,install:`📲 Install app on your phone`,installS:`Add an icon to your home screen`,refresh:`↻ Refresh`,
+netErr:`Network problem. Please try again.`,install:`📲 Install app on your phone`,installS:`Add an icon to your home screen`,captchaWait:`Please wait for the verification to finish.`,errAgree:`Please agree to the Privacy Policy to continue.`,agree1:`I have read and agree to the`,agree2:``,policyT:`Privacy Policy`,limitErr:`You have reached today's limit of 10 complaints. Please try again tomorrow.`,refresh:`↻ Refresh`,
 nHome:`Home`,nReport:`Report`,nTrack:`Status`,nNotices:`Notices`,nProfile:`Profile`,nDash:`Summary`,nList:`Complaints`,nPost:`Notices`,
 hello:`Hello, {n}`,heroP:`Tell us about the problems in your village. We will help take them to the right officials.`,heroS:`9 villages • One Gram Panchayat`,fileBtn:`＋ File a complaint`,myCount:`My complaints`,solvedCount:`My resolved`,newNotice:`Latest notice`,allNotices:`See all notices`,moreHdr:`More services`,
 noticesT:`Public notices`,noticesS:`Meetings and urgent announcements`,allowT:`Allowance problems`,allowS:`Old-age, widow and disability allowance`,ourVillages:`Our villages`,
@@ -191,6 +191,12 @@ async function upload(path,blob){const tk=await token();busy(1);try{let r;try{r=
 function compress(file){return new Promise((res,rej)=>{const img=new Image(),u=URL.createObjectURL(file);img.onload=()=>{const s=Math.min(1,1280/Math.max(img.width,img.height)),c=document.createElement('canvas');c.width=Math.round(img.width*s);c.height=Math.round(img.height*s);c.getContext('2d').drawImage(img,0,0,c.width,c.height);URL.revokeObjectURL(u);c.toBlob(b=>b?res(b):rej(new Error(t('photoErr'))),'image/jpeg',.72)};img.onerror=()=>rej(new Error(t('photoErr')));img.src=u})}
 async function loadPhoto(x){const el=$('phimg');if(!x||!x.photoPath||!el)return;try{const tk=await token();const r=await fetch(CFG.url+'/storage/v1/object/sign/complaint-photos/'+x.photoPath,{method:'POST',headers:{apikey:CFG.key,Authorization:'Bearer '+tk,'Content-Type':'application/json'},body:JSON.stringify({expiresIn:3600})});const j=await r.json();if(j.signedURL){el.src=CFG.url+'/storage/v1'+j.signedURL;el.hidden=false}}catch(e){}}
 
+/* ---------- captcha (Cloudflare Turnstile, optional) ---------- */
+let cfToken='',cfId=null;
+function mountCaptcha(){if(!CFG.turnstile||!$('cf'))return;const tryMount=()=>{if(!$('cf'))return;if(!window.turnstile){setTimeout(tryMount,300);return}cfToken='';cfId=window.turnstile.render('#cf',{sitekey:CFG.turnstile,callback:tk=>{cfToken=tk},'expired-callback':()=>{cfToken=''},'error-callback':()=>{cfToken=''}})};tryMount()}
+const capt=()=>cfToken?{gotrue_meta_security:{captcha_token:cfToken}}:{};
+function resetCaptcha(){cfToken='';try{if(window.turnstile&&cfId!=null)window.turnstile.reset(cfId)}catch(e){}}
+
 /* ---------- data ---------- */
 let data=[],notices=[];
 async function load(){
@@ -205,7 +211,7 @@ let tt;function toast(m){const x=$('toast');x.textContent=m;x.classList.add('on'
 function fail(e){console.error(e);toast(e&&e.message?e.message:t('netErr'))}
 const back=to=>`<button class="back" onclick="go('${to||'home'}')">${t('back')}</button>`;
 const NAV={citizen:[['home','⌂','nHome'],['report','＋','nReport'],['track','◎','nTrack'],['notices','▤','nNotices'],['profile','♙','nProfile']],admin:[['dash','▦','nDash'],['list','☰','nList'],['post','📢','nPost']]};
-const PARENT={allow:'home',done:'track',detail:'track',adetail:'list'};
+const PARENT={policy:'profile',allow:'home',done:'track',detail:'track',adetail:'list'};
 const REFRESH=['home','track','notices','detail','dash','list','adetail','post'];
 function go(p,a){S.page=p;S.arg=a;draw();if(S.role&&REFRESH.includes(p))refresh()}
 async function refresh(){const p=S.page;try{await load()}catch(e){if(e.net)toast(t('netErr'));return}
@@ -216,7 +222,7 @@ function draw(keep){
  const out=!S.role;document.documentElement.lang=lang==='or'?'or':'en';
  $('logout').textContent=t('logout');$('nav').hidden=out;$('logout').hidden=S.role!=='admin';
  $('sub').textContent=S.role==='admin'?t('subAdm'):t('subCit');
- const y=window.scrollY;const p=P[out?'login':S.page](S.arg);
+ const key=out?(S.page==='policy'?'policy':'login'):S.page;const y=window.scrollY;const p=P[key](S.arg);
  $('main').onclick=null;$('main').innerHTML=p.html;p.bind&&p.bind();
  if(!out){let cur=PARENT[S.page]||S.page;$('nav').innerHTML=NAV[S.role].map(([k,i,l])=>`<button data-k="${k}" class="${k===cur?'active':''}"><i>${i}</i>${t(l)}</button>`).join('')}
  window.scrollTo(0,keep?y:0);syncInstall();
@@ -229,12 +235,12 @@ const P={};
 let langPicked=false;
 async function citizenLogin(name,mobile,village){
  if(sess&&!sess.anon){sess=null;store.del('ap_sess')}
- if(!sess)saveSess(await authCall('signup',{data:{}}));
+ if(!sess)saveSess(await authCall('signup',{data:{},...capt()}));
  await rest('profiles?on_conflict=id',{method:'POST',prefer:'resolution=merge-duplicates,return=representation',body:{id:sess.uid,name,mobile,village}});
  S.user={name,mobile,village,uid:sess.uid};S.role='citizen';
 }
 async function adminLogin(email,pw){
- let j;try{j=await authCall('token?grant_type=password',{email,password:pw})}catch(e){if(e.status===400||e.status===401)throw new Error(t('errLogin'));throw e}
+ let j;try{j=await authCall('token?grant_type=password',{email,password:pw,...capt()})}catch(e){if(e.status===400||e.status===401)throw new Error(t('errLogin'));throw e}
  saveSess(j);const ok=await rest('rpc/is_admin',{method:'POST',body:{}});
  if(ok!==true){sess=null;store.del('ap_sess');throw new Error(t('notAdmin'))}
  S.role='admin';S.user={name:email,uid:sess.uid};
@@ -243,22 +249,43 @@ P.login=()=>({html:`<div class="login card"><div class="ico">🏡</div><h2 style
  bind(){let mode='citizen';
   const step=n=>{const b=$('lstep');
    if(n===0)b.innerHTML=`<div class="muted" style="margin-top:8px">${L.or.chooseLang} / ${L.en.chooseLang}</div><div class="langs"><button class="btn" data-l="or">ଓଡ଼ିଆ</button><button class="btn" data-l="en">English</button></div>`;
-   if(n===1)b.innerHTML=`<form id="f1"><label for="nm">${t('yourName')}</label><input id="nm" type="text" autocomplete="name"><label for="mob">${t('mobile')}</label><input id="mob" type="tel" inputmode="numeric" maxlength="10" autocomplete="tel-national"><label for="vl">${t('yourVillage')}</label><select id="vl"><option value="">${t('chooseV')}</option>${vopts(-1)}</select><p class="err" id="e" role="alert"></p><button class="btn wide" id="go">${t('start')}</button><div class="note">${t('deviceNote')}</div></form>`;
-   if(n===4)b.innerHTML=`<form id="f1"><label for="em">${t('email')}</label><input id="em" type="email" autocomplete="username"><label for="pw">${t('password')}</label><input id="pw" type="password" autocomplete="current-password"><p class="err" id="e" role="alert"></p><button class="btn wide" id="go">${t('enter')}</button></form>`;
+   if(n===1)b.innerHTML=`<form id="f1"><label for="nm">${t('yourName')}</label><input id="nm" type="text" autocomplete="name"><label for="mob">${t('mobile')}</label><input id="mob" type="tel" inputmode="numeric" maxlength="10" autocomplete="tel-national"><label for="vl">${t('yourVillage')}</label><select id="vl"><option value="">${t('chooseV')}</option>${vopts(-1)}</select><label class="check" style="align-items:flex-start"><input type="checkbox" id="agree" style="flex:none;margin-top:2px"><span>${t('agree1')} <button type="button" class="link" id="pol" style="padding:0">${t('policyT')}</button> ${t('agree2')}</span></label>${CFG.turnstile?'<div id="cf" style="margin:10px 0"></div>':''}<p class="err" id="e" role="alert"></p><button class="btn wide" id="go">${t('start')}</button><div class="note">${t('deviceNote')}</div></form>`;
+   if(n===4)b.innerHTML=`<form id="f1"><label for="em">${t('email')}</label><input id="em" type="email" autocomplete="username"><label for="pw">${t('password')}</label><input id="pw" type="password" autocomplete="current-password">${CFG.turnstile?'<div id="cf" style="margin:10px 0"></div>':''}<p class="err" id="e" role="alert"></p><button class="btn wide" id="go">${t('enter')}</button></form>`;
    $('toAdmin').hidden=n===0;$('toLang').hidden=n===0;$('toLang').textContent=t('toLang');$('toAdmin').textContent=n===4?t('toCit'):t('toAdmin');
    if(n===0){b.querySelectorAll('[data-l]').forEach(x=>x.onclick=()=>{lang=x.dataset.l;store.set('ap_lang',lang);langPicked=true;draw()});return}
    $('f1').onsubmit=async e=>{e.preventDefault();const er=m=>$('e').textContent=m;er('');
     try{
      if(n===1){const name=$('nm').value.trim(),mob=$('mob').value.trim(),v=$('vl').value;
       if(name.length<2)return er(t('errName'));if(!/^\d{10}$/.test(mob))return er(t('errMobile'));if(v==='')return er(t('errVillage'));
-      $('go').disabled=true;await citizenLogin(name,mob,+v)}
-     else{const em=$('em').value.trim(),pw=$('pw').value;if(!em||!pw)return er(t('errLogin'));$('go').disabled=true;await adminLogin(em,pw)}
+      if(!$('agree').checked)return er(t('errAgree'));if(CFG.turnstile&&!cfToken)return er(t('captchaWait'));$('go').disabled=true;await citizenLogin(name,mob,+v)}
+     else{const em=$('em').value.trim(),pw=$('pw').value;if(!em||!pw)return er(t('errLogin'));if(CFG.turnstile&&!cfToken)return er(t('captchaWait'));$('go').disabled=true;await adminLogin(em,pw)}
      await load();go(S.role==='admin'?'dash':'home');
-    }catch(err){$('go')&&($('go').disabled=false);er(err.message||t('netErr'))}};
-   const inp=b.querySelector('input');inp&&inp.focus()};
+    }catch(err){resetCaptcha();$('go')&&($('go').disabled=false);er(err.message||t('netErr'))}};
+   const inp=b.querySelector('input');inp&&inp.focus();mountCaptcha();const pl=$('pol');if(pl)pl.onclick=()=>go('policy')};
   $('toAdmin').onclick=()=>{mode=mode==='citizen'?'admin':'citizen';step(mode==='admin'?4:1)};
   $('toLang').onclick=()=>{langPicked=false;draw()};
   step(langPicked?1:0)}});
+
+
+/* ---------- privacy policy ---------- */
+const POLICY={
+or:[[`୧. ଆମେ କେଉଁ ତଥ୍ୟ ସଂଗ୍ରହ କରୁ`,`ଆପଣଙ୍କ ନାମ, ମୋବାଇଲ ନମ୍ବର ଓ ଗାଁ; ଆପଣ ଦାଖଲ କରୁଥିବା ଅଭିଯୋଗ (ବର୍ଗ, ବିବରଣୀ, ଫଟୋ, GPS ଲୋକେସନ୍ କିମ୍ବା ସ୍ଥାନର ପରିଚୟ); ଏବଂ ଆପଣଙ୍କ ଫୋନ ପାଇଁ ସ୍ୱୟଂଚାଳିତ ଭାବେ ତିଆରି ଏକ ଗୁପ୍ତ ପରିଚୟ ସଂଖ୍ୟା।`],
+[`୨. କାହିଁକି`,`କେବଳ ଅଭିଯୋଗ ଗ୍ରହଣ କରିବା, ସମ୍ପୃକ୍ତ ଅଧିକାରୀଙ୍କ ନିକଟରେ ପହଞ୍ଚାଇବା, ସମାଧାନ କରିବା ଏବଂ ସୂଚନା ଓ ଅଗ୍ରଗତି ଦେଖାଇବା ପାଇଁ।`],
+[`୩. କିଏ ଦେଖିପାରିବ`,`କେବଳ ଆପଣ ଏବଂ ଅନୁମତିପ୍ରାପ୍ତ ଗ୍ରାମ ପଞ୍ଚାୟତ ଅଧିକାରୀ। “ନାମ ଗୋପନ ରଖନ୍ତୁ” ବାଛିଲେ ଆପଣଙ୍କ ନାମ ଓ ମୋବାଇଲ ନମ୍ବର ସେହି ଅଭିଯୋଗ ସହ ସଂରକ୍ଷିତ ହୁଏ ନାହିଁ ଏବଂ ଏହି ଆପ୍‌ରେ ଅଧିକାରୀମାନେ ତାହା ଦେଖିପାରନ୍ତି ନାହିଁ। ଅଭିଯୋଗର ବିବରଣୀ, ଫଟୋ ଓ ସ୍ଥାନ ଅଧିକାରୀଙ୍କୁ ଦେଖାଯିବ।`],
+[`୪. ବିକ୍ରି ବା ଅନ୍ୟକୁ ଦିଆଯାଏ ନାହିଁ`,`ଆପଣଙ୍କ ତଥ୍ୟ ବିଜ୍ଞାପନଦାତା କିମ୍ବା ଅନ୍ୟ କାହାକୁ ବିକ୍ରି ବା ଭାଗ କରାଯାଏ ନାହିଁ। ତଥ୍ୟ ଏକ ସୁରକ୍ଷିତ କ୍ଲାଉଡ୍ ଡାଟାବେସ୍‌ରେ ରଖାଯାଏ।`],
+[`୫. କେତେ ଦିନ ରଖାଯାଏ`,`ପଞ୍ଚାୟତ ରେକର୍ଡ ପାଇଁ ଯେତେ ଦିନ ଆବଶ୍ୟକ ସେତେ ଦିନ।`],
+[`୬. ଆପଣଙ୍କ ଅଧିକାର`,`ପ୍ରୋଫାଇଲରେ ନାମ, ମୋବାଇଲ ଓ ଗାଁ ବଦଳାଇପାରିବେ। ତଥ୍ୟ ସଂଶୋଧନ କିମ୍ବା ଲିଭାଇବା ପାଇଁ ଗ୍ରାମ ପଞ୍ଚାୟତ କାର୍ଯ୍ୟାଳୟରେ ଅନୁରୋଧ କରନ୍ତୁ।`],
+[`୭. ସାବଧାନତା`,`ଅଭିଯୋଗରେ ଅନ୍ୟ କାହାର ମୋବାଇଲ ନମ୍ବର କିମ୍ବା ବ୍ୟକ୍ତିଗତ ତଥ୍ୟ ଲେଖନ୍ତୁ ନାହିଁ।`],
+[`୮. ପରିବର୍ତ୍ତନ`,`ଏହି ନୀତି ପାଇଲଟ୍ ସମୟ ପାଇଁ ଏବଂ ଭବିଷ୍ୟତରେ ବଦଳିପାରେ।`]],
+en:[[`1. What we collect`,`Your name, mobile number and village; the complaints you file (category, description, photo, GPS location or landmark); and a random private ID that is created for your phone.`],
+[`2. Why`,`Only to receive complaints, pass them to the right officials, resolve them, and show you notices and progress.`],
+[`3. Who can see it`,`Only you and authorised Gram Panchayat officers. If you choose "Hide my name", your name and mobile number are not saved with that complaint and officers cannot see them in this app. The complaint details, photo and location are visible to officers.`],
+[`4. Not sold or shared`,`Your data is not sold or shared with advertisers or anyone else. It is stored in a secure cloud database.`],
+[`5. How long it is kept`,`As long as needed for Panchayat records.`],
+[`6. Your choices`,`You can change your name, mobile number and village in Profile. To correct or delete your data, ask at the Gram Panchayat office.`],
+[`7. Please be careful`,`Do not write other people's mobile numbers or private details in a complaint.`],
+[`8. Changes`,`This policy applies during the pilot and may change in future.`]]};
+P.policy=()=>({html:`${back(S.role?'profile':'home')}<h2 style="margin-top:6px">${t('policyT')}</h2>${POLICY[lang].map(([h,b])=>`<div class="card"><b>${h}</b><div style="font-size:14px;line-height:1.7;margin-top:6px">${b}</div></div>`).join('')}`});
 
 /* ---------- shared ---------- */
 const itemHtml=x=>`<button class="item" data-id="${x.id}"><div class="top"><h3>${esc(cname(x.c))}</h3>${pill(x.st)}</div><p>${esc(x.d)}</p><div class="muted">${esc(vname(x.v))} • ${x.id} • ${fmt(x.t)}${x.anon?' • 🔒 '+t('anonTag'):''}<span class="go">›</span></div></button>`;
@@ -307,8 +334,8 @@ P.report=pre=>({html:`${back()}<h2 style="margin-top:6px">${t('reportT')}</h2><p
    try{let path=null;if(file){const blob=await compress(file);path=S.user.uid+'/'+Date.now()+'.jpg';await upload(path,blob)}
     const an=$('anon').checked;
     const r=await rest('complaints',{method:'POST',body:{village:+$('vil').value,category:cat,description:d,anonymous:an,reporter_name:an?null:S.user.name,reporter_mobile:an?null:S.user.mobile,gps:gps||null,landmark:$('lm').value.trim()||null,photo_path:path}});
-    await load();go('done','AP-'+(240100+r[0].id))}
-   catch(err){er(err.message||t('netErr'));sb.disabled=false}}}});
+    await load();if(r&&r[0])go('done','AP-'+(240100+r[0].id));else go('track')}
+   catch(err){er(/Daily complaint limit/.test(err.message)?t('limitErr'):(err.message||t('netErr')));sb.disabled=false}}}});
 
 P.done=id=>({html:`<div class="empty" style="padding-top:50px"><div style="font-size:54px">✅</div><h2>${t('doneT')}</h2><p>${t('doneNo')}<br><b style="font-size:22px;color:var(--ink)">${id}</b></p><p class="muted">${t('keepNo')}</p></div><button class="btn wide" onclick="go('track')">${t('viewMine')}</button><button class="link" style="width:100%" onclick="go('home')">${t('backHome')}</button>`});
 
@@ -324,7 +351,7 @@ P.allow=()=>({html:`${back()}<h2 style="margin-top:6px">${t('allowT')}</h2><p cl
 
 P.profile=()=>({html:`<div class="empty" style="padding-bottom:6px"><div style="font-size:46px">👤</div></div>
  <form id="pf"><label for="pn">${t('yourName')}</label><input id="pn" type="text" value="${esc(S.user.name)}"><label for="pm">${t('mobile')}</label><input id="pm" type="tel" inputmode="numeric" maxlength="10" value="${esc(S.user.mobile)}"><label for="pv">${t('myVillage')}</label><select id="pv">${vopts(S.user.village)}</select><p class="err" id="e" role="alert"></p><button class="btn wide">${t('saveProf')}</button></form>
- <label>${t('langLbl')}</label><div class="chips"><button class="chip" style="font-size:14px;padding:10px 16px" data-l="or" aria-pressed="${lang==='or'}">ଓଡ଼ିଆ</button><button class="chip" style="font-size:14px;padding:10px 16px" data-l="en" aria-pressed="${lang==='en'}">English</button></div>`,
+ <label>${t('langLbl')}</label><div class="chips"><button class="chip" style="font-size:14px;padding:10px 16px" data-l="or" aria-pressed="${lang==='or'}">ଓଡ଼ିଆ</button><button class="chip" style="font-size:14px;padding:10px 16px" data-l="en" aria-pressed="${lang==='en'}">English</button></div><div class="tiles" style="margin-top:14px"><button class="tile" onclick="go('policy')"><span class="ico">🔐</span><div><b>${t('policyT')}</b></div></button></div>`,
  bind(){document.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>setLang(b.dataset.l));
   $('pf').onsubmit=async e=>{e.preventDefault();const name=$('pn').value.trim(),mob=$('pm').value.trim(),v=+$('pv').value;
    if(name.length<2)return $('e').textContent=t('errName');if(!/^\d{10}$/.test(mob))return $('e').textContent=t('errMobile');$('e').textContent='';
@@ -372,6 +399,7 @@ if('serviceWorker' in navigator)window.addEventListener('load',()=>navigator.ser
 
 /* ---------- start ---------- */
 (async function init(){
+ if(CFG.turnstile){const sc=document.createElement('script');sc.src='https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';sc.async=true;document.head.appendChild(sc)}
  const l=store.get('ap_lang');if(l==='en'||l==='or'){lang=l;langPicked=true}
  try{const raw=store.get('ap_sess');
   if(raw){sess=JSON.parse(raw);await token();
